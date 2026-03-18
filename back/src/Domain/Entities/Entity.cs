@@ -2,6 +2,8 @@ using Domain.Events;
 using Domain.Interfaces;
 using FluentValidation;
 using FluentValidation.Results;
+using System.ComponentModel.DataAnnotations.Schema;
+using System.Text.Json.Serialization;
 
 namespace Domain.Entities;
 
@@ -13,7 +15,12 @@ public abstract class Entity<TEntity> : AbstractValidator<TEntity>, IHasDomainEv
 
     public abstract bool IsValid();
 
+    [JsonIgnore]
+    [NotMapped]
     public ValidationResult ValidationResult { get; protected set; }
+
+    [JsonIgnore]
+    [NotMapped]
     public List<DomainEvent> DomainEvents { get; set; }
 
     protected Entity()

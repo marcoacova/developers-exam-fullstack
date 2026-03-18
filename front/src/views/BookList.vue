@@ -51,7 +51,7 @@ export default {
             this.error = null
             try {
                 const response = await fetch(
-                    `/api/BookControllerr?page=${this.currentPage}&pageSize=${this.pageSize}`
+                    `/api/api/book?page=${this.currentPage}&pageSize=${this.pageSize}`
                 )
                 if (!response.ok) {
                     throw new Error(`HTTP error! status: ${response.status}`)

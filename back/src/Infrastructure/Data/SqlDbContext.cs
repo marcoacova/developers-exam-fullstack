@@ -2,6 +2,7 @@ using System.Reflection;
 using Domain.Interfaces;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
+using Infrastructure.Data.Mappings;
 
 namespace Infrastructure.Data;
 
